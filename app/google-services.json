@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "296455230444",
+    "project_id": "catatankeuangandb",
+    "storage_bucket": "catatankeuangandb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:296455230444:android:a706694d799a4d03a1a6c9",
+        "android_client_info": {
+          "package_name": "com.kiki.tugasakhir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRGWa8bHy4dQsyhREXaXd-cRNWcpaQYsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
